@@ -17,6 +17,8 @@ from benchmark.tasks import TASKS
 from coding_agent.agent import build_agent, collect, make_llm
 from coding_agent.workspace import Workspace
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "reports" / "benchmark_results.json"
 
